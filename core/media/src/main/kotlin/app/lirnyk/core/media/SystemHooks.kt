@@ -3,8 +3,12 @@ package app.lirnyk.core.media
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import android.media.AudioManager
 import android.os.Build
+import android.os.SystemClock
+import android.view.KeyEvent
 import app.lirnyk.core.model.AutoResumePolicy
+import app.lirnyk.core.model.RemoteButton
 import app.lirnyk.core.model.ResumeState
 
 /**
@@ -48,4 +52,21 @@ object ExternalPlayersProbe {
             context.packageManager.queryIntentServices(Intent(action), 0).map { it.serviceInfo.packageName }
         }.getOrDefault(emptyList())
     }.filter { it != context.packageName }.distinct().sorted()
+}
+
+/**
+ * Remote for another player through [AudioManager.dispatchMediaKeyEvent]: a press and a release of a media key, as if it
+ * came from the steering wheel. Android routes it to the player that is playing or played last (which can be Lirnyk
+ * itself). Needs no permission and reads nothing from other apps.
+ */
+object ExternalMediaKeys {
+    /** Returns false only when the system has no audio service (then nothing was sent). */
+    fun send(context: Context, button: RemoteButton): Boolean {
+        val am = context.getSystemService(AudioManager::class.java) ?: return false
+        val now = SystemClock.uptimeMillis()
+        return runCatching {
+            am.dispatchMediaKeyEvent(KeyEvent(now, now, KeyEvent.ACTION_DOWN, button.keyCode, 0))
+            am.dispatchMediaKeyEvent(KeyEvent(now, now, KeyEvent.ACTION_UP, button.keyCode, 0))
+        }.isSuccess
+    }
 }

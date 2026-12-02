@@ -51,7 +51,8 @@
     <string name="src_unmounted">niepodłączony</string>
     <string name="src_tracks">Utworów: %1$d, dostępnych: %2$d</string>
     <string name="src_other_players">Inne odtwarzacze</string>
-    <string name="src_other_players_body">Sterowanie innymi odtwarzaczami pojawi się później, tylko przez oficjalne połączenia Androida. Test radia pokazuje, które odtwarzacze je udostępniają.</string>
+    <string name="src_other_players_body">Lirnyk może naciskać odtwórz/pauza, następny i poprzedni dla innego odtwarzacza, jak przyciski na kierownicy. Android przekazuje je odtwarzaczowi, który gra lub grał ostatnio. Nazwy utworów innych odtwarzaczy nie są pokazywane.</string>
+    <string name="src_open_remote">Pilot innego odtwarzacza</string>
     <string name="set_title">Ustawienia</string>
     <string name="set_autoresume">Wznawiaj muzykę po uruchomieniu radia</string>
     <string name="set_autoresume_body">Tylko jeśli muzyka grała przy wyłączeniu auta. Ten sam utwór, to samo miejsce.</string>
@@ -71,6 +72,11 @@
     <string name="chk_copy">Kopiuj</string>
     <string name="chk_copied">Raport skopiowany</string>
     <string name="chk_players">Odtwarzacze z oficjalnym połączeniem multimediów</string>
-    <string name="chk_players_body">Aplikacje na tym radiu udostępniające publiczne połączenie multimediów Androida. Lirnyk będzie sterować innymi odtwarzaczami tylko przez takie oficjalne połączenia (kolejny etap). Nie prosi o dostęp do powiadomień.</string>
+    <string name="chk_players_body">Aplikacje na tym radiu udostępniające publiczne połączenie multimediów Androida. Pokazywanie nazw ich utworów przez takie oficjalne połączenia pojawi się w kolejnym etapie; pilot innego odtwarzacza działa już przez przyciski multimediów. Lirnyk nie prosi o dostęp do powiadomień.</string>
     <string name="chk_players_none">Nie znaleziono</string>
+    <string name="remote_title">Inny odtwarzacz</string>
+    <string name="remote_body">Te przyciski działają jak przyciski na kierownicy: Android przekazuje je odtwarzaczowi, który gra lub grał ostatnio. Najpierw uruchom inny odtwarzacz. Nazwa jego utworu nie jest tu pokazywana.</string>
+    <string name="remote_lirnyk_playing">Teraz gra Lirnyk, więc przyciski sterują nim. Zatrzymaj go i uruchom inny odtwarzacz.</string>
+    <string name="remote_failed">Radio nie przyjęło przycisku</string>
+    <string name="play_pause">Odtwórz / pauza</string>
 </resources>

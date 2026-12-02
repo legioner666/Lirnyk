@@ -67,7 +67,8 @@ S = {
     "src_unmounted": ("not connected", "не підключено", "niepodłączony"),
     "src_tracks": ("Tracks: %1$d, available: %2$d", "Треків: %1$d, доступно: %2$d", "Utworów: %1$d, dostępnych: %2$d"),
     "src_other_players": ("Other players", "Інші плеєри", "Inne odtwarzacze"),
-    "src_other_players_body": ("Controlling other players comes in a later stage, only through official Android connections. The head unit check lists which installed players offer one.", "Керування іншими плеєрами — на наступному етапі, лише через офіційні підключення Android. «Перевірка магнітоли» показує, які встановлені плеєри їх надають.", "Sterowanie innymi odtwarzaczami pojawi się później, tylko przez oficjalne połączenia Androida. Test radia pokazuje, które odtwarzacze je udostępniają."),
+    "src_other_players_body": ("Lirnyk can press play/pause, next and previous for another player, like the steering-wheel buttons. Android sends them to the player that is playing or played last. Track names of other players are not shown.", "Lirnyk може натискати «грати/пауза», «далі» і «назад» для іншого плеєра, як кнопки на кермі. Android передає їх плеєру, який грає або грав останнім. Назви треків інших плеєрів не показуються.", "Lirnyk może naciskać odtwórz/pauza, następny i poprzedni dla innego odtwarzacza, jak przyciski na kierownicy. Android przekazuje je odtwarzaczowi, który gra lub grał ostatnio. Nazwy utworów innych odtwarzaczy nie są pokazywane."),
+    "src_open_remote": ("Remote for another player", "Пульт іншого плеєра", "Pilot innego odtwarzacza"),
     # settings
     "set_title": ("Settings", "Налаштування", "Ustawienia"),
     "set_autoresume": ("Continue music after the head unit starts", "Продовжувати музику після запуску магнітоли", "Wznawiaj muzykę po uruchomieniu radia"),
@@ -89,8 +90,14 @@ S = {
     "chk_copy": ("Copy", "Копіювати", "Kopiuj"),
     "chk_copied": ("Report copied", "Звіт скопійовано", "Raport skopiowany"),
     "chk_players": ("Players with an official media connection", "Плеєри з офіційним медіапідключенням", "Odtwarzacze z oficjalnym połączeniem multimediów"),
-    "chk_players_body": ("Apps on this head unit that offer Android's public media connection. Lirnyk will control other players only through such official connections (later stage). It does not ask for notification access.", "Застосунки на цій магнітолі, які надають публічне медіапідключення Android. Керувати іншими плеєрами Lirnyk буде лише через такі офіційні підключення (на наступному етапі). Доступу до сповіщень він не просить.", "Aplikacje na tym radiu udostępniające publiczne połączenie multimediów Androida. Lirnyk będzie sterować innymi odtwarzaczami tylko przez takie oficjalne połączenia (kolejny etap). Nie prosi o dostęp do powiadomień."),
+    "chk_players_body": ("Apps on this head unit that offer Android's public media connection. Showing their track names through such official connections comes in a later stage; the remote for another player already works with media keys. Lirnyk does not ask for notification access.", "Застосунки на цій магнітолі, які надають публічне медіапідключення Android. Показ назв їхніх треків через такі офіційні підключення буде на наступному етапі; пульт іншого плеєра вже працює через медіакнопки. Доступу до сповіщень Lirnyk не просить.", "Aplikacje na tym radiu udostępniające publiczne połączenie multimediów Androida. Pokazywanie nazw ich utworów przez takie oficjalne połączenia pojawi się w kolejnym etapie; pilot innego odtwarzacza działa już przez przyciski multimediów. Lirnyk nie prosi o dostęp do powiadomień."),
     "chk_players_none": ("None found", "Не знайдено", "Nie znaleziono"),
+    # remote for another player
+    "remote_title": ("Another player", "Інший плеєр", "Inny odtwarzacz"),
+    "remote_body": ("These buttons work like the steering-wheel buttons: Android sends them to the player that is playing or played last. Start the other player first. Its track name is not shown here.", "Ці кнопки працюють як кнопки на кермі: Android передає їх плеєру, який грає або грав останнім. Спершу запустіть інший плеєр. Назва його треку тут не показується.", "Te przyciski działają jak przyciski na kierownicy: Android przekazuje je odtwarzaczowi, który gra lub grał ostatnio. Najpierw uruchom inny odtwarzacz. Nazwa jego utworu nie jest tu pokazywana."),
+    "remote_lirnyk_playing": ("Lirnyk is playing now, so the buttons control Lirnyk. Pause it and start the other player.", "Зараз грає Lirnyk, тому кнопки керують ним. Поставте його на паузу і запустіть інший плеєр.", "Teraz gra Lirnyk, więc przyciski sterują nim. Zatrzymaj go i uruchom inny odtwarzacz."),
+    "remote_failed": ("This head unit did not accept the button", "Магнітола не прийняла кнопку", "Radio nie przyjęło przycisku"),
+    "play_pause": ("Play / pause", "Грати / пауза", "Odtwórz / pauza"),
 }
 
 

@@ -51,7 +51,8 @@
     <string name="src_unmounted">не підключено</string>
     <string name="src_tracks">Треків: %1$d, доступно: %2$d</string>
     <string name="src_other_players">Інші плеєри</string>
-    <string name="src_other_players_body">Керування іншими плеєрами — на наступному етапі, лише через офіційні підключення Android. «Перевірка магнітоли» показує, які встановлені плеєри їх надають.</string>
+    <string name="src_other_players_body">Lirnyk може натискати «грати/пауза», «далі» і «назад» для іншого плеєра, як кнопки на кермі. Android передає їх плеєру, який грає або грав останнім. Назви треків інших плеєрів не показуються.</string>
+    <string name="src_open_remote">Пульт іншого плеєра</string>
     <string name="set_title">Налаштування</string>
     <string name="set_autoresume">Продовжувати музику після запуску магнітоли</string>
     <string name="set_autoresume_body">Лише якщо музика грала, коли авто вимкнули. Той самий трек, те саме місце.</string>
@@ -71,6 +72,11 @@
     <string name="chk_copy">Копіювати</string>
     <string name="chk_copied">Звіт скопійовано</string>
     <string name="chk_players">Плеєри з офіційним медіапідключенням</string>
-    <string name="chk_players_body">Застосунки на цій магнітолі, які надають публічне медіапідключення Android. Керувати іншими плеєрами Lirnyk буде лише через такі офіційні підключення (на наступному етапі). Доступу до сповіщень він не просить.</string>
+    <string name="chk_players_body">Застосунки на цій магнітолі, які надають публічне медіапідключення Android. Показ назв їхніх треків через такі офіційні підключення буде на наступному етапі; пульт іншого плеєра вже працює через медіакнопки. Доступу до сповіщень Lirnyk не просить.</string>
     <string name="chk_players_none">Не знайдено</string>
+    <string name="remote_title">Інший плеєр</string>
+    <string name="remote_body">Ці кнопки працюють як кнопки на кермі: Android передає їх плеєру, який грає або грав останнім. Спершу запустіть інший плеєр. Назва його треку тут не показується.</string>
+    <string name="remote_lirnyk_playing">Зараз грає Lirnyk, тому кнопки керують ним. Поставте його на паузу і запустіть інший плеєр.</string>
+    <string name="remote_failed">Магнітола не прийняла кнопку</string>
+    <string name="play_pause">Грати / пауза</string>
 </resources>

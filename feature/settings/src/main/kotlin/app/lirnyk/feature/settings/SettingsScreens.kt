@@ -13,6 +13,7 @@ import android.widget.TextView
 import app.lirnyk.core.media.FolderScanner
 import app.lirnyk.core.media.LibraryRepository
 import app.lirnyk.core.media.Lirnyk
+import app.lirnyk.core.media.Routes
 import app.lirnyk.core.media.ThemeMode
 import app.lirnyk.core.media.VolumeInfo
 import app.lirnyk.core.model.Library
@@ -79,6 +80,7 @@ class SourcesActivity : BaseActivity() {
 
         form.section(getString(UiR.string.src_other_players))
         form.body(getString(UiR.string.src_other_players_body))
+        form.button(getString(UiR.string.src_open_remote), UiR.drawable.ic_lk_play) { open(Routes.REMOTE) }
     }
 
     private fun pickFolder() {
