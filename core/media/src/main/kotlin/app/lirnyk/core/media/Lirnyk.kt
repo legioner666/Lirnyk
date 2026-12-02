@@ -45,6 +45,7 @@ object Routes {
     const val SOURCES = "app.lirnyk.feature.settings.SourcesActivity"
     const val SETTINGS = "app.lirnyk.feature.settings.SettingsActivity"
     const val CHECK = "app.lirnyk.feature.diagnostics.HeadUnitCheckActivity"
+    const val REMOTE = "app.lirnyk.feature.player.RemoteActivity"
 }
 
 /** Steering-wheel and media keys seen in this process (head-unit check). In memory only, bounded. */
